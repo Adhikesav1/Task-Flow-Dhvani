@@ -2,6 +2,11 @@
 const {createCaptcha} = require('../service/captchaService');
 const authService = require('../service/authservice');
 const user = require('../models/user');
+const {
+  REFRESH_COOKIE_NAME,
+  setRefreshCookie,
+  clearRefreshCookie,
+} = require('../utils/tokenUtils');
 
 // method to create the captcha
 const getCaptcha = async (req, res, next)=>{
@@ -50,25 +55,15 @@ const verifyEmail = async (req, res, next)=>{
         next(err);
     }
 };
-
 const login = async (req, res, next)=>{
     try{
         const { user,token } = await authService.login(req.body);
-
-        res.cookie('token', token,{
-            //maintains in browser alone
-            httpOnly: true,
-            //cookie work only in that site
-            sameSite: 'strict',
-            //one day expiry
-            maxAge: 24*60*60*1000,
-        })
 
         //sends 200 success and data of captcha to frontend
         res.status(200).json({
             success:true,
             message: 'Login Successful',
-            data:{user},
+            user,
         });
     }
     catch(err){
@@ -76,16 +71,54 @@ const login = async (req, res, next)=>{
     }
 };
 
-const logout = (req, res) => {
-  res.clearCookie('token', {
-    httpOnly: true,
-    sameSite: 'strict',
-  });
+const verifyLogin = async (req, res, next)=>{
+    try{
+        const {accessToken, refreshToken, user} =await authService.verifyLogin(req.body);
+        setRefreshCookie(res,refreshToken);
+        //sends 200 success and data of captcha to frontend
+        res.status(200).json({
+            success:true,
+            accessToken,
+            user,
+        });
+    }
+    catch(err){
+        next(err);
+    }
+};
 
-  res.status(200).json({
-    success: true,
-    message: 'Logged out successfully',
-  });
+const refresh = async (req, res, next)=>{
+    try{
+        const incomingToken = req.cookies[REFRESH_COOKIE_NAME];
+        const {acccessToken, refreshToken, user} =await authService.refresh(incomingToken)
+        setRefreshCookie(res,refreshToken);
+        //sends 200 success and data of captcha to frontend
+        res.status(200).json({
+            success:true,
+            acccessToken,
+            user,
+        });
+    }
+    catch(err){
+        clearRefreshCookie(res);
+        next(err);
+    }
+};
+
+const logout = async (req, res, next) => {
+  try{
+        const incomingToken = req.cookies[REFRESH_COOKIE_NAME];
+        await authService.logout(incomingToken);
+        clearRefreshCookie(res);
+         //sends 200 success and data of captcha to frontend
+        res.status(200).json({
+            success:true,
+            message: 'Logout Successful',
+        });
+    }
+    catch(err){
+        next(err);
+    }
 };
 
 
@@ -95,4 +128,6 @@ module.exports = {
     login, 
     verifyEmail,
     logout,
+    verifyLogin,
+    refresh,
 };
