@@ -39,7 +39,9 @@ router.get('/captcha', captchaLimiter, authController.getCaptcha);
 router.post('/register', authlimiter, validate(registerSchema), authController.register);
 router.post('/login', authlimiter, validate(loginSchema), authController.login);
 router.post('/verifyEmail', authlimiter, validate(verifyEmailSchema), authController.verifyEmail);
-router.post('/logout', authController.logout);
+router.post('/verifyLogin', validate(verifyEmailSchema), authController.verifyLogin);
+router.post('/refresh', authlimiter, authController.refresh);
+router.post('/logout', authlimiter, authController.logout);
 
 
 module.exports = router;

@@ -15,6 +15,7 @@ app.use(
     credentials: true,
   }));
 app.use(express.json());
+app.use(cookieParser())
 
 
 app.get('/api/test1', (req, res) => {
