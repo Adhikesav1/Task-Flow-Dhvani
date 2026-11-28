@@ -21,7 +21,7 @@ const createCaptcha = async () => {
     expiresAt: new Date(Date.now() + CAPTCHA_TIMELIMIT),
   });
 
-  console.log(`[DEV CAPTCHA] Answer: ${captcha.text}`);
+  console.log(`captcha Answer: ${captcha.text}`);
   return {
     // to indicate that this is a system managed field and not clash with user defined id elsewhere.
     captchaID: record._id,
