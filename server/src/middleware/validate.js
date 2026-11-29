@@ -1,7 +1,7 @@
 const appError = require('../utils/appError');
 
 // accepts both schema and middleware request response
-const validate = (schema) => (req,_res, next)=>{
+const validate = (schema, source = 'body') => (req,_res, next)=>{
 
     // storing result
     const result = schema.safeParse(req.body);
