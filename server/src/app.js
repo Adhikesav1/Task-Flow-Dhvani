@@ -2,6 +2,9 @@ const express = require('express');
 const cors = require('cors');
 const cookieParser = require('cookie-parser');
 
+const taskRoutes = require('./routes/taskRoutes');
+const userRoutes = require('./routes/userRoutes');
+
 //imports for routes and error handling global
 const authRoutes = require('./routes/authRoutes');
 const errorHandler = require('./middleware/errorHandler');
@@ -15,7 +18,8 @@ app.use(
     credentials: true,
   }));
 app.use(express.json());
-app.use(cookieParser())
+//cookie parser so that middleware can parse them into req.cookies 
+app.use(cookieParser());
 
 
 app.get('/api/test1', (req, res) => {
@@ -23,8 +27,8 @@ app.get('/api/test1', (req, res) => {
 });
 
 app.use('/api/auth',authRoutes);
-
-
+app.use('/api/tasks', taskRoutes);
+app.use('/api/users', userRoutes);
 
 //Must be placed in the end, so the all routes are under this global setting.
 app.use(errorHandler);

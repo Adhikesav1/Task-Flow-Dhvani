@@ -20,7 +20,7 @@ const protect = (req,res,next)=>{
     try{
         //verify the token
         const decoded = jwt.verify(token, process.env.JWT_SECRET);
-        req.user = {id: decoded.userId, role: decoded.role};
+        req.user = {userId: decoded.userId, role: decoded.role};
         next();
     }catch(err){
         return next(new appError('Access token Invalid or expired',401));
