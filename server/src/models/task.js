@@ -15,6 +15,12 @@ const taskSchema = new mongoose.Schema(
         maxlength:[1000,'Description cannot exceed 1000 character'],
         default:'',
     },
+    notes:{
+        type:String,
+        trim:true,
+        maxlength:[1000,'notes'],
+        default:'',
+    },
     status:{
         type:String,
         enum:['todo','in_progress','done'],

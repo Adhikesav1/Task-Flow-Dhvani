@@ -1,0 +1,1712 @@
+{
+  "info": {
+    "_postman_id": "4d5ce1a3-9c9f-4494-b69c-d3acb987e6f4",
+    "name": "Taskflow API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "25454370"
+  },
+  "item": [
+    {
+      "name": "CRUD",
+      "item": [
+        {
+          "name": "ListUsers",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Get User List",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "users"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "219"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"db-N0gWv61AQL7yI2yVXgpTYCCHda4\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 05:49:34 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"data\": [\n        {\n            \"id\": \"6b0a904c3797ea07535a31e2\",\n            \"name\": \"Adhikesav\",\n            \"email\": \"akesav1611@gmail.com\",\n            \"role\": \"member\"\n        },\n        {\n            \"id\": \"6b0bbc29137251872227b2c3\",\n            \"name\": \"Adhikesav\",\n            \"email\": \"admin@gmail.com\",\n            \"role\": \"admin\"\n        }\n    ]\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "get/captcha",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Aut",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZGhpMiIsImlhdCI6MTc1MTUzODM4NSwiZXhwIjoxNzUxNTc0Mzg1fQ.8O2B3kCOyL4cbxnnQkJn_0FTzQU8t8JwMLmLwJen754",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n        \"userid\": \"adhi3\",\r\n        \"password\":\"Bonkai18@\", \r\n        \"first_name\":\"Adhikesav3\",\r\n        \"last_name\": \"M\",\r\n        \"usertype\":\"01\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/captcha",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "captcha"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "get/captcha",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Aut",
+                    "value": "",
+                    "type": "text",
+                    "disabled": true
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZGhpMiIsImlhdCI6MTc1MTUzODM4NSwiZXhwIjoxNzUxNTc0Mzg1fQ.8O2B3kCOyL4cbxnnQkJn_0FTzQU8t8JwMLmLwJen754",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n        \"userid\": \"adhi3\",\r\n        \"password\":\"Bonkai18@\", \r\n        \"first_name\":\"Adhikesav3\",\r\n        \"last_name\": \"M\",\r\n        \"usertype\":\"01\"\r\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/captcha",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "captcha"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "18"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 03:47:37 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795837665"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "10499"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"2903-00FQH4l+Vqi6a6iJbpUbkEUuKvY\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"data\": {\n        \"captchaID\": \"6b0a4ed92c1caaaa82d4f99f\",\n        \"image\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"150\\\" height=\\\"50\\\" viewBox=\\\"0,0,150,50\\\"><path fill=\\\"#df76c4\\\" d=\\\"M74.34 39.94L74.28 39.88L72.40 39.94L72.24 39.78Q71.33 39.82 70.38 39.94L70.41 39.97L70.43 39.99Q70.88 33.66 70.88 29.67L71.01 29.79L71.03 29.81Q67.06 23.15 59.41 14.47L59.33 14.38L59.35 14.40Q61.17 15.43 64.52 16.22L64.60 16.30L64.54 16.24Q69.49 21.73 72.50 26.94L72.53 26.97L72.60 27.04Q75.65 21.53 80.03 16.51L80.02 16.49L79.93 16.41Q82.36 16.02 84.87 15.22L84.93 15.28L84.84 15.19Q78.78 21.27 73.91 29.68L73.90 29.68L73.84 29.62Q73.92 36.74 74.23 39.83ZM83.38 17.31L85.97 14.33L86.03 14.40Q83.01 15.64 79.89 16.10L79.86 16.08L79.90 16.11Q75.67 20.83 72.86 25.93L72.79 25.87L72.78 25.85Q70.71 22.27 67.52 18.38L67.56 18.42L67.56 18.43Q67.19 18.32 66.69 18.24L66.64 18.20L66.78 18.34Q66.03 17.47 64.51 15.79L64.56 15.84L64.57 15.86Q61.05 14.96 58.08 13.40L58.15 13.47L58.13 13.45Q65.90 21.99 70.66 29.91L70.57 29.81L70.72 29.96Q70.53 36.20 69.92 40.35L69.94 40.38L69.87 40.31Q70.76 40.44 72.21 40.32L72.06 40.18L72.20 41.34L72.07 41.21Q72.17 41.77 72.09 42.30L71.97 42.18L72.02 42.22Q75.58 42.25 77.33 42.44L77.42 42.53L77.31 42.42Q76.13 37.81 76.02 31.83L75.99 31.81L76.03 31.85Q80.36 23.35 86.91 16.00L86.93 16.02L83.42 17.34Z\\\"/><path d=\\\"M8 34 C68 47,89 3,136 24\\\" stroke=\\\"#ed6cad\\\" fill=\\\"none\\\"/><path fill=\\\"#6eccec\\\" d=\\\"M56.56 34.68L56.51 34.64L56.68 34.80Q56.56 38.26 53.40 39.56L53.43 39.59L53.46 39.62Q51.55 40.41 47.14 40.56L47.17 40.60L47.12 40.55Q42.22 40.55 39.97 39.37L40.16 39.56L40.03 39.43Q38.21 38.15 38.36 34.80L38.30 34.74L38.44 34.87Q38.48 34.26 38.67 32.28L38.72 32.33L38.68 32.30Q38.82 30.72 38.82 29.73L38.75 29.66L38.69 29.60Q38.83 21.75 34.64 14.32L34.54 14.22L34.63 14.31Q35.66 14.85 38.63 15.92L38.72 16.01L38.58 15.87Q41.47 22.60 41.47 29.99L41.45 29.96L41.48 30.00Q41.62 30.74 41.52 31.92L41.45 31.85L41.41 31.81Q41.39 33.07 41.39 33.68L41.41 33.70L41.36 33.64Q41.43 36.00 42.99 36.99L42.91 36.90L42.83 36.83Q44.59 37.75 47.56 37.75L47.61 37.80L47.46 37.65Q50.05 37.62 51.69 36.44L51.73 36.48L51.83 36.58Q53.66 35.21 53.51 32.70L53.51 32.70L53.50 32.69Q53.39 31.28 53.39 29.95L53.44 30.00L53.40 29.96Q53.43 22.95 55.83 16.44L55.71 16.32L58.02 15.89L57.93 15.80Q58.93 15.54 60.03 15.08L60.03 15.08L59.99 15.04Q56.37 22.28 56.37 29.85L56.41 29.89L56.37 29.85Q56.41 30.72 56.54 32.36L56.45 32.27L56.54 32.36Q56.67 33.99 56.67 34.79ZM58.77 35.64L58.78 35.65L58.72 35.59Q57.80 30.59 58.53 25.49L58.49 25.46L58.52 25.48Q59.24 20.27 61.64 15.89L61.82 16.08L61.72 15.97Q61.05 16.22 59.60 16.86L59.54 16.80L59.57 16.83Q59.92 15.96 60.72 14.40L60.78 14.46L60.88 14.57Q57.37 15.73 55.47 16.08L55.36 15.97L55.51 16.12Q53.15 22.63 53.15 29.90L53.00 29.76L53.15 29.90Q53.15 31.27 53.22 32.68L53.21 32.66L53.16 32.61Q53.37 35.07 51.58 36.29L51.45 36.16L51.47 36.18Q50.01 37.27 47.49 37.30L47.44 37.25L47.46 37.27Q44.70 37.33 43.25 36.56L43.24 36.56L43.38 36.69Q43.22 36.11 43.14 35.66L43.16 35.67L43.23 35.74Q43.03 35.08 43.14 34.59L43.17 34.61L43.26 34.71Q43.39 32.28 43.39 29.96L43.47 30.04L43.45 30.02Q43.51 24.26 41.99 18.36L42.03 18.40L41.89 18.27Q41.26 18.24 39.85 17.89L39.89 17.94L39.72 17.76Q39.30 16.43 38.84 15.52L38.93 15.61L38.91 15.58Q36.22 14.84 33.82 13.47L33.88 13.52L33.85 13.49Q38.45 21.06 38.45 29.78L38.42 29.75L38.37 29.70Q38.43 31.39 38.27 33.11L38.22 33.05L38.19 33.02Q37.96 35.43 38.04 36.61L38.19 36.76L38.03 36.60Q38.26 38.62 39.52 39.76L39.56 39.80L39.49 39.73Q40.54 42.27 45.19 42.65L45.08 42.54L45.23 42.69Q47.25 42.77 49.38 42.85L49.42 42.88L49.40 42.87Q54.75 43.04 57.53 42.08L57.59 42.14L57.63 42.18Q59.11 41.19 59.11 39.14L59.21 39.23L59.14 39.17Q59.19 38.07 58.73 35.60Z\\\"/><path d=\\\"M19 18 C62 13,87 27,138 16\\\" stroke=\\\"#b3da3e\\\" fill=\\\"none\\\"/><path fill=\\\"#ef7fd3\\\" d=\\\"M30.38 40.39L30.40 40.40L30.39 40.40Q27.40 36.49 24.77 27.85L24.87 27.95L24.70 27.77Q24.18 25.77 23.38 23.64L23.30 23.55L20.53 32.43L20.42 32.33Q18.55 37.19 16.15 40.43L16.29 40.57L16.18 40.46Q15.46 40.66 13.83 40.81L13.80 40.78L13.67 40.65Q13.94 39.63 13.94 38.37L13.78 38.21L13.87 38.30Q13.90 32.31 11.15 26.18L11.15 26.18L11.08 26.11Q7.99 19.25 2.13 14.26L2.20 14.34L2.22 14.35Q4.35 15.04 6.72 15.58L6.55 15.41L6.69 15.55Q15.28 23.91 16.57 34.88L16.61 34.91L16.67 34.97Q18.23 31.59 19.68 26.22L19.71 26.25L19.65 26.19Q21.73 18.79 22.22 17.38L22.17 17.33L24.47 17.38L24.44 17.35Q25.13 19.37 25.78 21.69L25.75 21.66L26.93 26.05L26.94 26.06Q28.61 31.60 30.01 34.84L29.95 34.77L29.87 34.70Q31.58 23.12 39.50 15.77L39.57 15.85L39.61 15.89Q41.12 15.53 44.09 14.88L43.96 14.75L44.08 14.87Q38.75 19.17 35.70 25.30L35.60 25.19L35.73 25.33Q32.56 31.48 32.56 38.26L32.62 38.32L32.52 38.22Q32.51 39.31 32.58 40.45L32.69 40.57L31.46 40.36L31.46 40.36Q30.86 40.29 30.29 40.29ZM36.63 43.28L36.66 43.31L36.68 43.34Q35.30 39.63 35.41 35.74L35.46 35.79L35.42 35.75Q35.74 24.19 45.10 15.93L45.24 16.07L45.28 16.11Q44.19 16.20 42.25 16.73L42.22 16.71L42.33 16.81Q43.32 16.02 45.23 14.23L45.13 14.13L45.15 14.15Q42.57 15.00 39.64 15.50L39.49 15.35L39.57 15.42Q32.09 22.56 30.19 32.04L30.17 32.02L30.23 32.09Q29.59 30.38 26.73 18.92L26.76 18.95L26.77 18.95Q26.22 18.90 25.26 18.90L25.32 18.95L24.96 17.83L25.02 17.89Q25.02 17.47 24.79 16.98L24.69 16.88L21.89 16.97L21.73 16.81Q21.06 19.41 19.78 24.53L19.67 24.42L19.60 24.35Q18.52 29.67 17.53 32.14L17.35 31.96L17.45 32.06Q15.84 24.13 10.28 17.81L10.40 17.93L10.25 17.78Q9.78 17.72 8.83 17.53L8.96 17.67L8.95 17.66Q8.12 16.72 6.56 15.08L6.54 15.06L6.60 15.12Q3.19 14.30 1.02 13.50L0.93 13.41L0.98 13.46Q6.79 18.28 10.06 24.48L9.97 24.39L10.01 24.43Q13.45 31.03 13.45 38.03L13.34 37.92L13.34 37.93Q13.45 39.59 13.26 41.19L13.22 41.15L13.28 41.21Q13.54 41.24 13.99 41.15L14.00 41.15L13.84 40.99Q14.38 40.98 14.61 40.98L14.52 40.89L14.64 42.04L14.61 42.01Q14.54 42.40 14.62 42.93L14.73 43.04L14.69 43.01Q15.88 42.97 18.16 42.82L18.03 42.69L18.15 42.81Q21.82 37.46 24.56 28.05L24.39 27.89L24.40 27.90Q27.22 36.73 30.19 40.69L30.29 40.79L30.22 40.72Q30.66 40.70 31.50 40.82L31.53 40.85L31.61 40.92Q32.31 41.82 33.38 42.89L33.38 42.89L33.42 42.93Q34.31 43.10 36.71 43.37Z\\\"/><path fill=\\\"#afe976\\\" d=\\\"M95.04 29.83L95.17 29.96L95.12 29.91Q94.73 29.74 94.42 29.74L94.56 29.88L94.54 29.86Q93.12 29.77 91.68 30.61L91.77 30.70L91.66 30.60Q90.36 31.73 90.36 33.63L90.40 33.67L90.50 33.77Q90.36 37.06 91.88 38.39L91.95 38.46L91.92 38.43Q92.81 39.55 95.09 39.55L95.18 39.63L95.10 39.56Q95.37 39.59 95.67 39.59L95.80 39.72L95.68 39.60Q97.47 39.67 98.61 38.04L98.62 38.05L98.50 37.93Q99.53 36.41 99.46 34.62L99.55 34.72L99.49 34.65Q99.59 34.22 99.59 33.80L99.57 33.79L99.62 33.84Q99.55 31.98 98.18 30.82L98.34 30.98L98.23 30.86Q96.88 29.72 95.09 29.87ZM99.54 40.00L99.67 40.13L99.66 40.12Q98.52 41.91 94.79 42.02L94.94 42.17L94.90 42.13Q91.42 42.16 89.83 40.56L89.77 40.50L89.77 40.50Q88.47 38.90 87.67 34.10L87.60 34.04L87.56 34.00Q87.27 32.25 87.27 31.00L87.38 31.11L87.26 30.99Q87.35 29.30 88.08 28.23L88.09 28.24L88.10 28.25Q89.28 26.70 92.25 26.70L92.32 26.76L92.39 26.83Q98.58 26.71 100.49 29.29L100.54 29.35L100.63 29.44Q100.74 28.56 101.16 26.96L101.17 26.97L101.17 26.97Q102.39 26.63 104.83 25.83L104.95 25.95L104.91 25.92Q102.34 31.41 102.11 37.73L102.23 37.85L102.28 37.90Q101.99 44.01 104.13 49.84L104.19 49.90L104.07 49.78Q102.46 49.27 100.67 49.01L100.55 48.89L100.62 48.96Q99.66 44.95 99.54 40.00ZM100.41 49.32L100.29 49.20L100.37 49.27Q101.15 49.49 102.56 49.79L102.48 49.72L102.45 49.68Q102.66 50.39 103.23 51.80L103.28 51.84L103.21 51.78Q105.77 52.47 108.05 53.77L108.10 53.81L108.20 53.91Q104.03 47.19 104.03 38.66L104.13 38.76L104.07 38.71Q104.12 32.39 106.59 26.61L106.49 26.50L106.59 26.60Q105.86 26.86 104.49 27.51L104.59 27.61L104.44 27.46Q104.88 26.80 105.53 25.24L105.47 25.18L105.52 25.23Q104.03 25.84 100.83 26.71L100.74 26.62L100.73 26.60Q100.61 27.17 100.31 28.35L100.35 28.39L100.36 28.41Q98.30 26.46 92.17 26.31L92.15 26.29L92.22 26.36Q88.96 26.22 87.59 27.70L87.53 27.65L87.72 27.84Q86.92 28.94 86.96 30.84L86.99 30.88L86.86 30.74Q87.03 33.81 88.02 37.58L87.98 37.54L87.96 37.52Q88.75 40.05 89.66 41.01L89.56 40.91L90.00 41.35L89.97 41.31Q91.06 44.00 96.50 44.23L96.61 44.34L96.48 44.21Q97.52 44.26 99.35 43.96L99.50 44.11L99.44 44.04Q99.82 47.05 100.43 49.33ZM96.88 32.08L96.97 32.17L96.93 32.14Q97.97 32.10 98.80 32.41L98.82 32.43L98.80 32.40Q99.04 32.99 99.16 33.60L99.28 33.73L99.25 33.69Q99.30 34.20 99.23 34.81L99.22 34.80L99.27 34.86Q99.27 36.76 98.24 38.05L98.12 37.93L98.24 38.05Q97.08 39.47 95.21 39.28L95.24 39.32L95.21 39.29Q93.80 39.17 92.85 38.75L92.87 38.77L92.93 38.83Q92.65 38.10 92.65 36.88L92.53 36.76L92.67 36.90Q92.55 36.47 92.55 36.17L92.55 36.16L92.60 36.22Q92.53 34.40 93.86 33.23L93.97 33.34L93.80 33.17Q95.27 32.15 97.03 32.23Z\\\"/><path fill=\\\"#e54c4c\\\" d=\\\"M122.91 32.21L113.63 22.17L113.70 22.23Q114.48 25.87 114.48 29.61L114.51 29.63L114.36 29.48Q114.39 35.49 112.33 41.05L112.47 41.18L112.37 41.09Q111.37 41.42 109.13 42.18L109.14 42.20L109.13 42.18Q111.97 36.42 111.97 29.72L111.88 29.63L111.89 29.64Q111.99 21.10 107.50 13.68L107.47 13.65L107.49 13.67Q107.82 13.74 108.51 14.15L108.41 14.06L108.49 14.14Q120.62 25.39 128.47 34.64L128.51 34.69L128.42 34.60Q128.22 32.27 128.22 29.83L128.18 29.79L128.13 29.74Q128.17 22.54 130.68 16.34L130.75 16.41L130.68 16.34Q133.08 15.88 134.68 15.19L134.65 15.17L134.61 15.13Q131.36 21.35 131.05 28.51L130.99 28.45L131.06 28.52Q130.72 35.84 133.69 42.00L133.58 41.89L133.58 41.89Q133.08 41.89 132.67 41.70L132.65 41.68L132.59 41.62Q128.02 37.66 122.81 32.11L122.94 32.24ZM136.17 45.05L136.20 45.08L136.21 45.09Q136.76 45.34 137.18 45.53L137.19 45.54L137.92 45.77L138.08 45.93Q132.74 38.80 132.74 29.44L132.82 29.52L132.82 29.52Q132.79 22.25 136.10 16.01L136.06 15.97L136.12 16.03Q135.48 16.27 134.08 16.88L134.07 16.88L134.05 16.86Q134.38 15.96 135.22 14.40L135.30 14.48L135.34 14.52Q132.81 15.35 130.38 15.92L130.37 15.92L130.32 15.86Q127.68 22.33 127.68 29.75L127.78 29.85L127.83 29.90Q127.74 31.67 127.93 33.65L127.99 33.71L127.98 33.70Q123.25 27.95 118.49 23.34L118.59 23.44L108.43 13.65L108.56 13.78Q107.87 13.36 106.65 12.79L106.78 12.92L106.69 12.83Q111.62 20.61 111.62 29.71L111.57 29.66L111.59 29.69Q111.64 36.85 108.56 42.87L108.54 42.85L108.54 42.85Q108.81 42.70 110.44 42.09L110.40 42.05L110.32 41.97Q110.17 42.92 109.34 44.41L109.27 44.34L109.20 44.27Q110.57 43.78 114.03 42.98L114.01 42.96L114.11 43.06Q116.44 36.93 116.44 29.73L116.45 29.75L116.33 29.63Q116.34 27.54 116.11 25.41L116.11 25.41L116.12 25.42Q127.57 38.20 136.17 45.06Z\\\"/></svg>\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "post/register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Adhikesav\",\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"password\": \"Adhikesav18@\",\r\n  \"confirmPassword\": \"Adhikesav18@\",\r\n  \"captchaId\": \"6b0a91653797ea07535a31e4\",\r\n  \"captchaAnswer\": \"pPw5c\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "captcha: expire/invalid",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"Adhikesav\",\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"password\": \"Adhikesav18@\",\r\n  \"confirmPassword\": \"Adhikesav18@\",\r\n  \"captchaId\": \"6b0a8f5c3797ea07535a31e0\",\r\n  \"captchaAnswer\": \"xhdhm\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "19"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:25:29 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "56"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"38-MRxFu8c2/P5I7/ue0yjn2i8RSgc\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Captcha expired or invalid\"\n}"
+            },
+            {
+              "name": "successful: registration",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"Adhikesav\",\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"password\": \"Adhikesav18@\",\r\n  \"confirmPassword\": \"Adhikesav18@\",\r\n  \"captchaId\": \"6b0a901f3797ea07535a31e1\",\r\n  \"captchaAnswer\": \"kTbNu\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "18"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:26:52 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "311"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"137-0F5pI8UJhFAQ+N2htvJX2TikGG0\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Registration successfull, please verify your email with the Otp sent.\",\n    \"data\": {\n        \"user\": {\n            \"name\": \"Adhikesav\",\n            \"email\": \"akesav1611@gmail.com\",\n            \"role\": \"member\",\n            \"isVerified\": false,\n            \"createdAt\": \"2026-11-28T08:26:52.586Z\",\n            \"updatedAt\": \"2026-11-28T08:26:52.586Z\",\n            \"id\": \"6b0a904c3797ea07535a31e2\"\n        }\n    }\n}"
+            },
+            {
+              "name": "Failure: account already exists",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"Adhikesav\",\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"password\": \"Adhikesav18@\",\r\n  \"confirmPassword\": \"Adhikesav18@\",\r\n  \"captchaId\": \"6b0a91653797ea07535a31e4\",\r\n  \"captchaAnswer\": \"pPw5c\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Conflict",
+              "code": 409,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "15"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:31:55 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "71"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"47-goAtqAqhHm6jA5hSN7zA1M9fW50\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"An account with this email already exists\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "VerifyEmail",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"726289\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/verifyEmail",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "verifyEmail"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "VerifyEmail: successful",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"726289\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/verifyEmail",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "verifyEmail"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "17"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:29:14 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "297"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"129-nzJvveeg/Nu2Lok2Zx1/w7FRvWU\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \" Email has been verified successfully. You can Login IN.\",\n    \"data\": {\n        \"user\": {\n            \"name\": \"Adhikesav\",\n            \"email\": \"akesav1611@gmail.com\",\n            \"role\": \"member\",\n            \"isVerified\": true,\n            \"createdAt\": \"2026-11-28T08:26:52.586Z\",\n            \"updatedAt\": \"2026-11-28T08:29:14.659Z\",\n            \"id\": \"6b0a904c3797ea07535a31e2\"\n        }\n    }\n}"
+            },
+            {
+              "name": "VerifyEmail: Validation Failed",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"76289\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/verifyEmail",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "verifyEmail"
+                  ]
+                }
+              },
+              "status": "Unprocessable Entity",
+              "code": 422,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "16"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:29:58 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "47"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"2f-cAiiX7dypsU5JiFBIEYElesyDe8\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"validation failed\"\n}"
+            },
+            {
+              "name": "VerifyEmail: email already verified",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"726289\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/verifyEmail",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "verifyEmail"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "10"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:34:30 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "55"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"37-Rj2i3msjnp9BPN/xl8EzV7q4ybM\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Email is already verified\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "post/login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"admin@gmail.com\",\r\n  \"password\": \"Admin@1234\",\r\n  \"captchaId\": \"6b0bbc4b137251872227b2c4\",\r\n  \"captchaAnswer\": \"vOqyF\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Login successful",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"password\": \"Adhikesav18@\",\r\n  \"captchaId\": \"6b0a92c63797ea07535a31e5\",\r\n  \"captchaAnswer\": \"EykK2\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "9"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:38:04 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Set-Cookie",
+                  "value": "token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMGE5MDRjMzc5N2VhMDc1MzVhMzFlMiIsImlhdCI6MTc5NTg1NTA4NCwiZXhwIjoxNzk1OTQxNDg0fQ.p_9s_DheNgahLY_3jGiVUaxuHXzKjWrOsPsjA72I36Q; Max-Age=86400; Path=/; Expires=Sun, 29 Nov 2026 08:38:04 GMT; HttpOnly; SameSite=Strict"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "257"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"101-B6IC3ZMMgaL6UOtuG7V6+lCFUyg\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Login Successful\",\n    \"data\": {\n        \"user\": {\n            \"name\": \"Adhikesav\",\n            \"email\": \"akesav1611@gmail.com\",\n            \"role\": \"member\",\n            \"isVerified\": true,\n            \"createdAt\": \"2026-11-28T08:26:52.586Z\",\n            \"updatedAt\": \"2026-11-28T08:29:14.659Z\",\n            \"id\": \"6b0a904c3797ea07535a31e2\"\n        }\n    }\n}"
+            },
+            {
+              "name": "Login Failure",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"password\": \"Adhikesav18@\",\r\n  \"captchaId\": \"6b0a92c63797ea07535a31e5\",\r\n  \"captchaAnswer\": \"EykK2\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:39:20 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795855230"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "56"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"38-MRxFu8c2/P5I7/ue0yjn2i8RSgc\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Captcha expired or invalid\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "post/verifyLogin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"684400\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/verifyLogin",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "verifyLogin"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Otp Expired",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"163916\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/verifyLogin",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "verifyLogin"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "74"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"4a-EccX8/Q1N0z2dJEGiSRwY1rcRBo\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 11:50:17 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Otp has expired or invalid. Please try again\"\n}"
+            },
+            {
+              "name": "success: verified",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"203823\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/verifyLogin",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "verifyLogin"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Set-Cookie",
+                  "value": "refreshToken=914eae944fe4c67b9ca29af99540382edc44428906900c258fd857b622b597433a0ae05db08288b157d0f6431db64454d60bafdf485e0cab46b31df245271f95; Max-Age=604800; Path=/api/auth; Expires=Sat, 05 Dec 2026 11:52:59 GMT; HttpOnly; SameSite=Strict"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "123"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"7b-3YqTVgrj04B3+FPfUU2vlVbRpp8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 11:52:59 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"user\": {\n        \"id\": \"6b0a904c3797ea07535a31e2\",\n        \"name\": \"Adhikesav\",\n        \"email\": \"akesav1611@gmail.com\",\n        \"role\": \"member\"\n    }\n}"
+            },
+            {
+              "name": "success: verifies with Jwt",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"akesav1611@gmail.com\",\r\n  \"otp\": \"287182\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/verifyLogin",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "verifyLogin"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Set-Cookie",
+                  "value": "refreshToken=a11eba4451e784d4d8f5d971f03caaf59f58066271fe44fab7f53ebcd58f70f4d955be7569a469e8fb12941232442fcebed741b961f72466d70e434f4ec1eb28; Max-Age=604800; Path=/api/auth; Expires=Sat, 05 Dec 2026 12:10:16 GMT; HttpOnly; SameSite=Strict"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "337"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"151-hiHrbXQkw0funI8cEQv+x/bySr0\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 12:10:16 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjBhOTA0YzM3OTdlYTA3NTM1YTMxZTIiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk1ODY3ODE2LCJleHAiOjE3OTU4Njg3MTZ9.2lH4_tfHixM0xPgpo5Zn8AX4HoToEzn6fuKMxd2MVU0\",\n    \"user\": {\n        \"id\": \"6b0a904c3797ea07535a31e2\",\n        \"name\": \"Adhikesav\",\n        \"email\": \"akesav1611@gmail.com\",\n        \"role\": \"member\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "post/refresh",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/auth/refresh",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "refresh"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Unauthorised",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/refresh",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "refresh"
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "19"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 11:56:08 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795867869"
+                },
+                {
+                  "key": "Set-Cookie",
+                  "value": "refreshToken=; Path=/api/auth; Expires=Thu, 01 Jan 1970 00:00:00 GMT; HttpOnly; SameSite=Strict"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "51"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"33-pQd55Ni73TVOyRNwT5/09Iy1IQI\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Refresh token missing\"\n}"
+            },
+            {
+              "name": "refreshSuccessful",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/refresh",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "refresh"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "X-RateLimit-Limit",
+                  "value": "20"
+                },
+                {
+                  "key": "X-RateLimit-Remaining",
+                  "value": "18"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 12:02:49 GMT"
+                },
+                {
+                  "key": "X-RateLimit-Reset",
+                  "value": "1795868246"
+                },
+                {
+                  "key": "Set-Cookie",
+                  "value": "refreshToken=aaf08b673ffa8b268d09139866f1d0e2860561ea64f6833838f011f8dd9adf0fd9e97b3e5fc6d4c339189be4e855b105f01b3f3a33e0272a281e69e3afa5f54f; Max-Age=604800; Path=/api/auth; Expires=Sat, 05 Dec 2026 12:02:49 GMT; HttpOnly; SameSite=Strict"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "123"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"7b-3YqTVgrj04B3+FPfUU2vlVbRpp8\""
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"user\": {\n        \"id\": \"6b0a904c3797ea07535a31e2\",\n        \"name\": \"Adhikesav\",\n        \"email\": \"akesav1611@gmail.com\",\n        \"role\": \"member\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "post/logout",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/auth/logout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Logout",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:5000/api/auth/logout",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "http://localhost:5173"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Origin"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Set-Cookie",
+                  "value": "token=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; HttpOnly; SameSite=Strict"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "52"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"34-RTw5tHxjaaqEcEVbesn1aQCzRls\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 28 Nov 2026 08:43:39 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Logged out successfully\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "get/test1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Aut",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZGhpMiIsImlhdCI6MTc1MTUzODM4NSwiZXhwIjoxNzUxNTc0Mzg1fQ.8O2B3kCOyL4cbxnnQkJn_0FTzQU8t8JwMLmLwJen754",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n        \"userid\": \"adhi3\",\r\n        \"password\":\"Bonkai18@\", \r\n        \"first_name\":\"Adhikesav3\",\r\n        \"last_name\": \"M\",\r\n        \"usertype\":\"01\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/test1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "test1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Initial server test",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Aut",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZGhpMiIsImlhdCI6MTc1MTUzODM4NSwiZXhwIjoxNzUxNTc0Mzg1fQ.8O2B3kCOyL4cbxnnQkJn_0FTzQU8t8JwMLmLwJen754",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n        \"userid\": \"adhi3\",\r\n        \"password\":\"Bonkai18@\", \r\n        \"first_name\":\"Adhikesav3\",\r\n        \"last_name\": \"M\",\r\n        \"usertype\":\"01\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/test1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "test1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "http://localhost:5173"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "57"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"39-xSwQ5R2Kzk54Dx//XPqh2hwtLjM\""
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 03:55:24 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"TaskFlow is working properly\"\n}"
+        }
+      ]
+    }
+  ]
+}

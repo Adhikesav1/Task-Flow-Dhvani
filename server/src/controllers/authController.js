@@ -90,12 +90,12 @@ const verifyLogin = async (req, res, next)=>{
 const refresh = async (req, res, next)=>{
     try{
         const incomingToken = req.cookies[REFRESH_COOKIE_NAME];
-        const {acccessToken, refreshToken, user} =await authService.refresh(incomingToken)
+        const {accessToken, refreshToken, user} = await authService.refresh(incomingToken);
         setRefreshCookie(res,refreshToken);
         //sends 200 success and data of captcha to frontend
         res.status(200).json({
             success:true,
-            acccessToken,
+            accessToken,
             user,
         });
     }

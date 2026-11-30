@@ -27,6 +27,7 @@ const listTasks = async (query, user) => {
 
   //
   if (search) {
+    //i makes it case insensitive
     filter.title = { $regex: escapeRegex(search), $options: 'i' };
   }
   // pagination math
@@ -127,8 +128,11 @@ const updateTask = async (taskId, payload, user) => {
     }
 
     if (!isOwner && isAssignee) {
+      const allowedEdit=['status','description'];
+      //gets the field name of everything to be patch
       const keys = Object.keys(payload);
-      if (keys.some((k) => k !== 'status')) {
+      //even if there is one key other than status thorws error
+      if (keys.some((k) => !!allowedEdit.includes(k))) {
         throw new AppError('Assigned members can only update task status', 403);
       }
     }

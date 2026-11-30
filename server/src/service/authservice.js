@@ -9,7 +9,6 @@ const {
   hashToken,
   getRefreshExpiryDate,
 } = require('../utils/tokenUtils');
-const { default: refreshTokens } = require('../models/refreshTokens');
 
 
 const register = async ({name, email, password, captchaId, captchaAnswer}) =>{

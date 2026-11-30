@@ -1,0 +1,65 @@
+#Progress:
+
+All the [Must] in requirement file are alone Implemented.
+
+----
+
+#Prerequisites:
+
+- Node.js 22+ LTS
+- MongoDB Community Server (running locally on `mongodb://localhost:portnumber`)
+- VsCode/ Any respective IDE
+----
+# server/.env
+  -> Content
+    # PORT= DB port
+    # MONGO_URI= Localhost URL
+    # CLIENT_URL= Default Locahost URL;
+----
+
+To create Node and React projects:
+
+Backend:
+
+npm init -y
+npm install express mongoose dotenv cors
+npm install -D nodemon.
+
+---- 
+
+Client:
+
+npm create vite@latest client -- --template react
+
+-----
+
+Dependecies to be installed installed:
+
+Command to install: npm install <dependecy name>
+
+NodeJs:"
+
+"dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "svg-captcha": "^1.4.0",
+    "zod": "^4.6.7"
+},
+
+Client React:
+
+"dependencies": {
+    "axios": "^1.21.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+
+-----

@@ -5,6 +5,7 @@ const objectId = z.string().regex(/^[0-9a-fA-F]{24}$/, 'Invalid ID format');
 const createTaskSchema = z.object({
   title: z.string().trim().min(3, 'Title must be at least 3 characters').max(100),
   description: z.string().trim().max(1000).optional().default(''),
+  notes: z.string().trim().max(1000).optional().default(''),
   status: z.enum(['todo', 'in_progress', 'done']).optional().default('todo'),
   priority: z.enum(['low', 'medium', 'high']).optional().default('medium'),
   dueDate: z.coerce
@@ -22,6 +23,7 @@ const updateTaskSchema = z
   .object({
     title: z.string().trim().min(3).max(100).optional(),
     description: z.string().trim().max(1000).optional(),
+    notes: z.string().trim().max(1000).optional().default(''),
     status: z.enum(['todo', 'in_progress', 'done']).optional(),
     priority: z.enum(['low', 'medium', 'high']).optional(),
     //coerce is an library used to convert the incoming data into date in this case.
